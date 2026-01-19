@@ -11,8 +11,8 @@ import useStomp from "@/hooks/useStomp"
 import React from "react"
 import { group } from "console"
 
-const API_URL = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:8080"
-const WEBSOCKET_URL = process.env.NEXT_PUBLIC_WEBSOCKET_URL || "http://localhost:8080/ws"
+    const API_URL = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:8080"
+    const WEBSOCKET_URL = process.env.NEXT_PUBLIC_WEBSOCKET_URL || "http://localhost:8080/ws"
 
 export default function ChatInterface() {
   const { user } = useAuth()
