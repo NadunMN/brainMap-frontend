@@ -13,6 +13,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useAuth } from '@/contexts/AuthContext'; // Adjust the import path as necessary
 import { cn } from '@/lib/utils';
+import AiChatbot from '../components/chat/AiChatbot';
 // import { SparklesCore } from "../components/ui/sparkles";
 // import { Vortex } from "../components/ui/vortex";
 import { HeroParallax, products } from "../components/ui/hero-parallax";
@@ -274,9 +275,7 @@ const successStories: SuccessStory[] = [
 <JoinCommunity/>
 <ExpertsFeatures/>
 <ConnectLearnAchieveHero/>
-
-
-
+<AiChatbot />
 
     </>
   );
